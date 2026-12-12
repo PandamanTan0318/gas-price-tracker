@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T07:15:57.081Z",
+  "fetchedAt": "2026-12-12T01:51:23.096Z",
   "stations": [
     {
       "club": 4769,
@@ -8,16 +8,16 @@
         {
           "grade": "Unleaded",
           "gradeId": 11,
-          "price": 2.729
+          "price": 2.669
         },
         {
           "grade": "Premium",
           "gradeId": 16,
-          "price": 3.779
+          "price": 3.749
         }
       ],
-      "updatedAt": "2026-12-10T09:16:10.244590666Z",
-      "checkedAt": "2026-12-11T07:15:57.081Z",
+      "updatedAt": "2026-12-11T09:17:48.304819149Z",
+      "checkedAt": "2026-12-12T01:51:23.096Z",
       "error": null
     },
     {
@@ -27,16 +27,16 @@
         {
           "grade": "Unleaded",
           "gradeId": 11,
-          "price": 2.689
+          "price": 2.659
         },
         {
           "grade": "Premium",
           "gradeId": 16,
-          "price": 3.299
+          "price": 3.199
         }
       ],
-      "updatedAt": "2026-12-10T09:16:10.216081736Z",
-      "checkedAt": "2026-12-11T07:15:57.081Z",
+      "updatedAt": "2026-12-11T09:17:47.649523987Z",
+      "checkedAt": "2026-12-12T01:51:23.096Z",
       "error": null
     },
     {
@@ -46,16 +46,16 @@
         {
           "grade": "Unleaded",
           "gradeId": 11,
-          "price": 2.729
+          "price": 2.699
         },
         {
           "grade": "Premium",
           "gradeId": 16,
-          "price": 3.229
+          "price": 3.259
         }
       ],
-      "updatedAt": "2026-12-10T09:16:12.253082577Z",
-      "checkedAt": "2026-12-11T07:15:57.081Z",
+      "updatedAt": "2026-12-11T09:18:33.063976240Z",
+      "checkedAt": "2026-12-12T01:51:23.096Z",
       "error": null
     },
     {
@@ -65,16 +65,16 @@
         {
           "grade": "Unleaded",
           "gradeId": 11,
-          "price": 2.649
+          "price": 2.629
         },
         {
           "grade": "Premium",
           "gradeId": 16,
-          "price": 3.649
+          "price": 3.599
         }
       ],
-      "updatedAt": "2026-12-10T09:16:06.362007784Z",
-      "checkedAt": "2026-12-11T07:15:57.081Z",
+      "updatedAt": "2026-12-11T09:16:26.225685202Z",
+      "checkedAt": "2026-12-12T01:51:23.096Z",
       "error": null
     }
   ]
