@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T09:15:13.898Z",
+  "fetchedAt": "2026-12-24T20:11:57.193Z",
   "stations": [
     {
       "club": 4769,
@@ -16,8 +16,8 @@
           "price": 3.699
         }
       ],
-      "updatedAt": "2026-12-23T09:17:54.690898279Z",
-      "checkedAt": "2026-12-24T09:15:13.898Z",
+      "updatedAt": "2026-12-24T09:18:21.647513397Z",
+      "checkedAt": "2026-12-24T20:11:57.193Z",
       "error": null
     },
     {
@@ -32,11 +32,11 @@
         {
           "grade": "Premium",
           "gradeId": 16,
-          "price": 3.259
+          "price": 3.269
         }
       ],
-      "updatedAt": "2026-12-23T09:17:54.006593839Z",
-      "checkedAt": "2026-12-24T09:15:13.898Z",
+      "updatedAt": "2026-12-24T09:18:20.997628738Z",
+      "checkedAt": "2026-12-24T20:11:57.193Z",
       "error": null
     },
     {
@@ -46,16 +46,16 @@
         {
           "grade": "Unleaded",
           "gradeId": 11,
-          "price": 2.669
+          "price": 2.679
         },
         {
           "grade": "Premium",
           "gradeId": 16,
-          "price": 3.259
+          "price": 3.269
         }
       ],
-      "updatedAt": "2026-12-23T09:18:39.107947114Z",
-      "checkedAt": "2026-12-24T09:15:13.898Z",
+      "updatedAt": "2026-12-24T09:19:06.179406234Z",
+      "checkedAt": "2026-12-24T20:11:57.193Z",
       "error": null
     },
     {
@@ -65,16 +65,16 @@
         {
           "grade": "Unleaded",
           "gradeId": 11,
-          "price": 2.729
+          "price": 2.789
         },
         {
           "grade": "Premium",
           "gradeId": 16,
-          "price": 3.579
+          "price": 3.589
         }
       ],
-      "updatedAt": "2026-12-23T09:16:33.406943347Z",
-      "checkedAt": "2026-12-24T09:15:13.898Z",
+      "updatedAt": "2026-12-24T09:17:00.097822116Z",
+      "checkedAt": "2026-12-24T20:11:57.193Z",
       "error": null
     }
   ]
